@@ -1,6 +1,6 @@
 # bash.org quotes
 
-A collection of 21,092 bash.org-style IRC quotes, provided in multiple formats.
+The original bash.org quote database: 21,092 IRC quotes, provided in multiple formats.
 
 ## Files
 
