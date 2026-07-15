@@ -1,3 +1,5 @@
+ Because its really just multiplayer notepad. 
+
 # bash.org quotes
 
 The original bash.org quote database: 21,092 IRC quotes, provided in multiple formats.
