@@ -1,4 +1,4 @@
-# irc-quotes
+# bash.org quotes
 
 A collection of 21,092 bash.org-style IRC quotes, provided in multiple formats.
 
